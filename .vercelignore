@@ -1,0 +1,44 @@
+# Flutter build directories
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE and editor
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Platform
+android/
+ios/
+macos/
+windows/
+linux/
+
+# Dependencies
+pubspec.lock
+.pub/
+
+# Cache
+*.class
+*.log
+
+# Git
+.git/
+.gitignore
+
+# Test
+test/
+integration_test/
+
+# Documentation
+docs/
+README.md
+CHANGELOG.md
+LICENSE

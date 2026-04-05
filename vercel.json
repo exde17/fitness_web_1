@@ -1,0 +1,14 @@
+{
+  "buildCommand": "flutter build web --web-renderer html --release",
+  "outputDirectory": "build/web",
+  "framework": "other",
+  "env": {
+    "FLUTTER_HOME": "/opt/flutter"
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

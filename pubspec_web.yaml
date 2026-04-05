@@ -1,0 +1,16 @@
+# pubspec_web.yaml - Dependencias solo para web (referencia)
+# Algunas dependencias tienen limitaciones en web y necesitan alternativas:
+
+# ❌ NO FUNCIONAN EN WEB:
+# - qr_code_scanner_plus: Requiere cámara nativa (usar qr_flutter en su lugar)
+# - permission_handler: No aplica en web (solicitudes de permisos del navegador)
+# - open_file: Use url_launcher en su lugar
+
+# ✅ COMPATIBLE CON WEB:
+# - url_launcher: Funciona perfecto en web
+# - file_picker: Compatible pero con limitaciones
+# - dio: HTTP compatible
+# - shared_preferences: Compatible
+# - fl_chart: Compatible
+# - lottie: Compatible
+# - google_fonts: Compatible
